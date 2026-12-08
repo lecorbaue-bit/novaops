@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Mises à jour NovaOS
+Comment=Mettre à jour le système en un clic
+Exec=/usr/local/bin/nova-update
+Icon=system-software-update
+Categories=System;Settings;

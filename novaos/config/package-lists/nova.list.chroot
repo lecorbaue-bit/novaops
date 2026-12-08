@@ -1,0 +1,16 @@
+linux-image-amd64 live-boot live-config live-config-systemd
+intel-microcode amd64-microcode
+firmware-misc-nonfree firmware-realtek firmware-iwlwifi firmware-atheros firmware-amd-graphics
+xserver-xorg xserver-xorg-input-libinput
+lightdm lightdm-gtk-greeter
+xfce4-session xfwm4 xfce4-panel xfdesktop4 xfce4-settings xfce4-power-manager xfce4-notifyd
+xfce4-whiskermenu-plugin xfce4-pulseaudio-plugin
+greybird-gtk-theme elementary-xfce-icon-theme fonts-dejavu-core fonts-liberation
+polkitd pkexec lxpolkit
+thunar thunar-volman gvfs xfce4-terminal mousepad ristretto xarchiver mpv zenity
+firefox-esr firefox-esr-l10n-fr
+network-manager network-manager-gnome
+pipewire pipewire-pulse wireplumber pavucontrol
+systemd-zram-generator earlyoom sudo nano curl ca-certificates
+calamares calamares-settings-debian
+grub-pc-bin grub-efi-amd64-bin

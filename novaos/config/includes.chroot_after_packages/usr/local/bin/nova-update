@@ -1,0 +1,5 @@
+#!/bin/sh
+pkexec sh -c 'apt-get update && apt-get -y full-upgrade && apt-get -y autoremove --purge && apt-get clean' 2>&1 \
+ | zenity --progress --pulsate --auto-close --no-cancel \
+   --title="Mises à jour NovaOS" --text="Mise à jour en cours, patientez…"
+zenity --info --title="NovaOS" --text="Votre système est à jour."

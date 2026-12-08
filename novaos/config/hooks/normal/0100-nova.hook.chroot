@@ -1,0 +1,19 @@
+#!/bin/sh
+set -e
+systemctl disable NetworkManager-wait-online.service 2>/dev/null || true
+update-alternatives --set x-www-browser /usr/bin/firefox-esr 2>/dev/null || true
+update-alternatives --set gnome-www-browser /usr/bin/firefox-esr 2>/dev/null || true
+chmod +x /usr/local/bin/nova-update 2>/dev/null || true
+
+# Récupère logo, images et diaporama du branding Debian pour le branding « nova »
+mkdir -p /etc/calamares/branding/nova
+for d in /etc/calamares/branding/debian /usr/share/calamares/branding/debian; do
+  [ -d "$d" ] && cp -n "$d"/* /etc/calamares/branding/nova/ 2>/dev/null || true
+done
+# Garde notre branding.desc (cp -n ne l'écrase pas, mais on s'assure du nom des images)
+for f in logo.png welcome.png show.qml; do
+  [ -f /etc/calamares/branding/nova/$f ] || echo "ATTENTION: $f manquant dans le branding nova" >&2
+done
+
+apt-get clean
+rm -rf /var/lib/apt/lists/* /usr/share/doc/* /usr/share/man/* 2>/dev/null || true
